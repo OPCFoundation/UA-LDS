@@ -166,6 +166,7 @@ int ualds_platform_convert_ip_to_hostname(char *host, int len)
 				strncpy(host, hostname, sizeof(char)*len);
 				host[len - 1] = 0;
 			}
+			free (hostname);
 		}
 		freeaddrinfo(result);
 	}
