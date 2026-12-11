@@ -7,6 +7,9 @@ Version 1.04.422
 		- Add SBOM Samples + Security Policy for EU CRA.
 	Fixed issues:
 		- Fix stack buffer overflow on long host names: PullRequest #95
+		- Fix a number of assorted compile time warnings: PullRequest #96
+		- Fix caps parsing: PullRequest #97
+		- Fix linux/platform.c: free memory for hostname: PullRequest #98
 		
 Version 1.04.420
 	Highlights:
